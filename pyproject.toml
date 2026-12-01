@@ -1,6 +1,6 @@
 [project]
 name = "gluon-census-exporter"
-version = "2025.10.17"
+version = "2026.12.01"
 description = "Prometheus exporter for census data of Gluon communities"
 readme = "README.md"
 authors = [
