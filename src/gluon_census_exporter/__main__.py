@@ -9,6 +9,7 @@ import sys
 from collections import defaultdict
 from dataclasses import dataclass, field
 from functools import reduce
+from importlib.metadata import version as get_package_version
 from multiprocessing.pool import ThreadPool
 from pathlib import Path
 from typing import TYPE_CHECKING, TypedDict
@@ -24,6 +25,9 @@ if TYPE_CHECKING:
 
 
 log = structlog.get_logger()
+
+APP_VERSION = get_package_version("gluon-census-exporter")
+USER_AGENT = f"gluon-census-exporter/{APP_VERSION}"
 
 
 class PatternDef(TypedDict):
@@ -332,8 +336,11 @@ register_hook("nodes.json v2", SCHEMA_NODESJSONV2, parse_nodes_json_v2)
 
 
 def download(url: str, timeout: float = 5) -> requests.models.Response:
+    headers = {
+        "User-Agent": USER_AGENT,
+    }
     try:
-        response = requests.get(url, timeout=timeout)
+        response = requests.get(url, headers=headers, timeout=timeout)
     except requests.exceptions.RequestException as ex:
         log.msg("Exception caught while fetching url", ex=ex)
         raise
