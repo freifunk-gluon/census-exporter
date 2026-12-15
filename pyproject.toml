@@ -1,6 +1,6 @@
 [project]
 name = "gluon-census-exporter"
-version = "2025.10.17"
+version = "2026.12.01"
 description = "Prometheus exporter for census data of Gluon communities"
 readme = "README.md"
 authors = [
@@ -21,7 +21,7 @@ dependencies = [
 gluon-census-exporter = "gluon_census_exporter.__main__:main"
 
 [build-system]
-requires = ["uv_build>=0.7.22,<0.12"]
+requires = ["uv_build>=0.7.22,<0.14"]
 build-backend = "uv_build"
 
 [dependency-groups]

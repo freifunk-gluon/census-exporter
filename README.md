@@ -14,4 +14,4 @@ This file tracks the communities and their metadata URLs. Multiple URLs can be g
 
 ![Gluon communities rollout for v2020.1.x](images/communities_v2020.2.1.png)
 
-The full Grafana dashboard can be found over at https://stats.darmstadt.freifunk.net/d/CA5PRFmMz/gluon-census.
+The full Grafana dashboard can be found over at https://gluon-census.freifunk.net/.
