@@ -78,9 +78,6 @@
   "Essen": [
     "https://map.freifunk-essen.de/data/meshviewer.json"
   ],
-  "Eulenfunk": [
-    "https://map.eulenfunk.de/data/nodes.json"
-  ],
   "Flensburg": [
     "https://map.freifunk-flensburg.de/data/meshviewerv2.json"
   ],
@@ -174,6 +171,9 @@
   ],
   "Münsterland": [
     "https://meshviewer.freifunk-muensterland.de/data/meshviewer.json"
+  ],
+  "Neanderfunk": [
+    "https://karte.neanderfunk.de/data/nodes.json"
   ],
   "Neuendettelsau": [
     "https://karte.freifunk-neuendettelsau.de/data/nodes.json"
